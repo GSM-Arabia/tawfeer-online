@@ -1,0 +1,23 @@
+tawfeer-online-super
+│
+├── index.html               ← الصفحة الرئيسية
+├── shop.html                ← صفحة المتجر
+├── product.html             ← صفحة تفاصيل المنتج
+├── cart.html                ← صفحة السلة
+├── login.html               ← تسجيل دخول العملاء
+├── account.html             ← حساب العميل
+├── admin/
+│   ├── dashboard.html       ← لوحة التحكم الرئيسية
+│   ├── products.html        ← إدارة المنتجات
+│   ├── orders.html          ← إدارة الطلبات
+│   └── offers.html          ← إدارة العروض والكوبونات
+│
+├── css/
+│   └── style.css            ← تصميم احترافي بالكامل
+├── js/
+│   ├── store.js             ← نظام السلة والطلبات
+│   └── auth.js              ← تسجيل دخول العملاء
+├── images/
+│   └── منتجات وشعارات
+└── data/
+    └── products.json        ← قاعدة بيانات المنتجات

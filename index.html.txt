@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Tawfeer Online | توفير أونلاين</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Tawfeer Online | توفير أونلاين</h1>
+</header>
+
+<nav>
+<a href="index.html">الرئيسية</a>
+<a href="shop.html">المتجر</a>
+<a href="#">الملابس</a>
+<a href="#">الإلكترونيات</a>
+<a href="#">الإكسسوارات</a>
+<a href="#">العطور</a>
+<a href="cart.html">السلة</a>
+</nav>
+
+<section class="hero">
+<h2>عروض توفير أونلاين</h2>
+<p>خصومات حتى 50%</p>
+</section>
+
+<section class="products">
+
+<div class="product">
+<img src="https://via.placeholder.com/200">
+<h3>ساعة ذكية</h3>
+<p>40$</p>
+<button onclick="addToCart()">شراء</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/200">
+<h3>سماعات بلوتوث</h3>
+<p>25$</p>
+<button onclick="addToCart()">شراء</button>
+</div>
+
+</section>
+
+<a class="whatsapp" href="https://wa.me/967784905979">واتساب</a>
+
+<script src="js/store.js"></script>
+
+</body>
+</html>
